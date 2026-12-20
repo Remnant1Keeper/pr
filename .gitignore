@@ -1,0 +1,22 @@
+# Private data and credentials — never publish these
+.env
+.env.*
+config/
+data/
+logs/
+/assets/
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Build products and local environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+release/
+*.spec
+.DS_Store
